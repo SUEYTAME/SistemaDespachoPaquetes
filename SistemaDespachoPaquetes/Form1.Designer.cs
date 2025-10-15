@@ -95,6 +95,7 @@
             this.txtZip.Name = "txtZip";
             this.txtZip.Size = new System.Drawing.Size(100, 22);
             this.txtZip.TabIndex = 11;
+            this.txtZip.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.txtZip_KeyPress);
             // 
             // cmbState
             // 
@@ -189,6 +190,7 @@
             this.cmbFilterState.Name = "cmbFilterState";
             this.cmbFilterState.Size = new System.Drawing.Size(203, 24);
             this.cmbFilterState.TabIndex = 12;
+            this.cmbFilterState.SelectedIndexChanged += new System.EventHandler(this.cmbFilterState_SelectedIndexChanged);
             // 
             // lstPackages
             // 
@@ -207,6 +209,7 @@
             this.btnBack.TabIndex = 4;
             this.btnBack.Text = "<BACK";
             this.btnBack.UseVisualStyleBackColor = true;
+            this.btnBack.Click += new System.EventHandler(this.btnBack_Click);
             // 
             // btnRemove
             // 
@@ -216,6 +219,7 @@
             this.btnRemove.TabIndex = 7;
             this.btnRemove.Text = "Remove";
             this.btnRemove.UseVisualStyleBackColor = true;
+            this.btnRemove.Click += new System.EventHandler(this.btnRemove_Click);
             // 
             // btnEdit
             // 
@@ -225,6 +229,7 @@
             this.btnEdit.TabIndex = 8;
             this.btnEdit.Text = "Edit";
             this.btnEdit.UseVisualStyleBackColor = true;
+            this.btnEdit.Click += new System.EventHandler(this.btnEdit_Click);
             // 
             // btnNext
             // 
@@ -234,6 +239,7 @@
             this.btnNext.TabIndex = 9;
             this.btnNext.Text = "NEXT>";
             this.btnNext.UseVisualStyleBackColor = true;
+            this.btnNext.Click += new System.EventHandler(this.btnNext_Click);
             // 
             // btnAdd
             // 
@@ -243,6 +249,7 @@
             this.btnAdd.TabIndex = 10;
             this.btnAdd.Text = "Add";
             this.btnAdd.UseVisualStyleBackColor = true;
+            this.btnAdd.Click += new System.EventHandler(this.btnAdd_Click);
             // 
             // btnScanNew
             // 
@@ -252,6 +259,7 @@
             this.btnScanNew.TabIndex = 11;
             this.btnScanNew.Text = "Scan New";
             this.btnScanNew.UseVisualStyleBackColor = true;
+            this.btnScanNew.Click += new System.EventHandler(this.btnScanNew_Click);
             // 
             // Form1
             // 
